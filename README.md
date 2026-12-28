@@ -46,8 +46,11 @@ Use this if you also want to scroll in apps running as administrator. It starts 
 4. **Actions** tab: **New...** → **Start a program** → select `middleclick-scroll.exe`.
 5. **Conditions** tab: clear both power options in this order so the tool can start on battery power and keep running when you unplug the computer.
    1. Check **Start the task only if the computer is on AC power** if it is unchecked. This lets you change the option below it.
-   2. Uncheck **Stop if the computer switches to battery power**. This setting can still take effect when grayed out.
+   2. Uncheck **Stop if the computer switches to battery power**. This setting [can still take effect when grayed out](https://superuser.com/questions/1323880/).
    3. Uncheck **Start the task only if the computer is on AC power**.
+
+   Microsoft documents the [battery start restriction](https://learn.microsoft.com/en-us/windows/win32/taskschd/tasksettings-disallowstartifonbatteries) and the [stop-on-battery setting](https://learn.microsoft.com/en-us/windows/win32/taskschd/tasksettings-stopifgoingonbatteries) separately.
+
 6. **Settings** tab: uncheck **Stop the task if it runs longer than**.
 
 <br>
